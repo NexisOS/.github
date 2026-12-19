@@ -68,7 +68,7 @@ Two consequences follow directly:
 5. [SECURITY.md](https://github.com/NexisOS/.github/blob/main/SECURITY.md) - Reporting security vulnerabilities and responsible disclosure.
 6. [PULL_REQUEST_TEMPLATE.md](https://github.com/NexisOS/.github/blob/main/PULL_REQUEST_TEMPLATE.md) - Template for submitting pull requests.
 7. [GOVERNANCE.md](https://github.com/NexisOS/.github/blob/main/GOVERNANCE.md) - Overview of project governance structure.
-8. [AI_Policy.md](https://github.com/NexisOS/.github/blob/main/AI_Policy.md) - Discuses proper use of AI-assisted design.
+8. [AI_POLICY.md](https://github.com/NexisOS/.github/blob/main/AI_POLICY.md) - Discuses proper use of AI-assisted design.
 
 ---
 
